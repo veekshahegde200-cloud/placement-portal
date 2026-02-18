@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<!-- saved from url=(0030)http://localhost:808/chat.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <title>BHANDARKARS ARTS AND SCIENCE PLACEMENT CELL</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation Bar Styles */
+        .navbar {
+            background-color: #fff;
+            padding: 10px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+            position: sticky;
+            top:0;
+            z-index: 1000;
+        }
+
+        .navbar-left img {
+            height: 80px;
+        }
+
+        .navbar-center {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .navbar-center a {
+            text-decoration: none;
+            color: #5a5a5a;
+            font-weight: 500;
+            position: relative;
+            padding: 8px 12px;
+            font-size:16px;
+
+        }
+         .navbar-center a:hover {
+         color: #00a8c8;
+        }
+
+        .dropdown {
+            position: relative;
+            display: inline-block;
+        }
+
+        .dropdown-content {
+            display: none;
+            position: absolute;
+            background-color: #ffffff;
+            min-width: 160px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+            z-index: 1;
+            top: 100%;
+            left: 0;
+            border-radius: 8px;
+        }
+
+        .dropdown-content a {
+            display: block;
+            padding: 10px 15px;
+            text-align: left;
+            color: #333;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+       /*.faq-btn {
+            display: flex;
+            position: fixed;
+            top: 120px;
+            right: 20px;
+            background-color: #00a8c8;
+            color: white;
+            padding: 10px 15px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+        }*/
+        .faq-box {
+           background-color: #00a8c8;
+           color: white;
+           padding: 10px 15px;
+           border-radius: 6px;
+           text-decoration: none;
+           font-weight: bold;
+           box-shadow: 0px 3px 6px rgba(0,0,0,0.15);
+           transition: background-color 0.3s;
+       }
+
+      .faq-box:hover {
+           background-color: #0091ac;
+       }
+
+        header {
+            background: #fff;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        header img {
+            width: 150px;
+        }
+
+        h1 {
+            font-size: 2em;
+            margin-top: 20px;
+        }
+
+        h1 span {
+            color: #00bcd4;
+        }
+
+        header p {
+            margin: 10px 0;
+        }
+
+        .btn {
+            background: #00bcd4;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 20px;
+        }
+
+        .section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .section-light {
+            background: #fff;
+            padding: 40px 20px;
+            text-align: center;
+        }
+.image-btn-wrapper {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.logo {
+    max-width: 200px; /* adjust as needed */
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+        
+         .section-light h2 {
+         font-size: 28px;
+         color: #222;
+         margin-bottom: 20px;
+      }
+
+        .section-dark {
+            background: #f0f0f0;
+        }
+
+        .section img {
+            width: 100px;
+            margin-top: 20px;
+        }
+
+        .objectives {
+            text-align: left;
+            max-width: 800px;
+            margin: auto;
+           list-style: none;
+        }
+
+        .objectives li {
+            margin-bottom: 10px;
+            
+        }
+
+        .statistics {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat {
+            background: #00bcd4;
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 180px;
+            text-align: center;
+        }
+
+        .stat:nth-child(2) { background: #28a745; }
+        .stat:nth-child(3) { background: #f39c12; }
+        .stat:nth-child(4) { background: #e74c3c; }
+
+        .companies img {
+            margin: 10px 30px;
+            height: 50px;
+            opacity: 0.7;
+        }
+
+        footer {
+             background-color: #34424b;
+             color: white;
+             padding: 20px;
+             display: flex;
+             justify-content: space-between;
+             align-items: center;
+             flex-wrap: wrap;
+        }
+
+        footer .social-icons a {
+            color: white;
+            margin: 0 8px;
+            text-decoration: none;
+            margin: 0 5px;
+            transition: color 0.3s;
+        }
+
+        footer .social-icons i {
+            font-size: 20px;
+        }
+        .social-icons a:hover {
+           color: #00aaff; /* blue on hover */
+        }
+    </style>
+    <!-- FontAwesome for icons -->
+    <script src="img/JF3OUvgk_400x400.jpg" crossorigin="anonymous"></script>
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<div class="navbar">
+    <div class="navbar-left">
+        <img src="img/JF3OUvgk_400x400.jpg" alt="BHANDARKARS PLACEMENT CELL">
+    </div>
+    <div class="navbar-center">
+        <a href="http://localhost:808/index.php">Home</a>
+
+        <div class="dropdown">
+            <a href="http://localhost:808/chat.html#">Login ▼</a>
+            <div class="dropdown-content">
+                <a href="http://localhost:808/admin.php">Admin Login</a>
+                <a href="http://localhost:808/student_login.php">Student Login</a>
+                <a href="http://localhost:808/company_login.php">Company Login</a>
+            </div>
+        </div>
+
+        <div class="dropdown">
+            <a href="http://localhost:808/placementcell.html">Register ▼</a>
+            <div class="dropdown-content">
+                <a href="http://localhost:808/student_register.php">Student Register</a>
+                <a href="http://localhost:808/placement_cell.php">Placement Cell</a>
+            </div>
+        </div>
+
+        <a href="http://localhost:808/contact.php">Contact</a>
+        <a href="http://localhost:808/faq.php" class="faq-box">FAQ</a>
+
+    </div>
+</div>
+
+<header>
+    <!--<img src="C:\Users\ADMIN\Downloads\JF3OUvgk_400x400.jpg" alt="BHANDARKARS">-->
+    <h1>Welcome to <span>Bhandarkars Arts and Science Placement Cell</span></h1>
+    <p>For Your Entire Placement Journey.</p>
+    <a href="http://localhost:808/login.php" class="btn">Login</a>
+</header>
+
+<section class="section section-light">
+    <h2>Placement <span style="color:#00bcd4;">Portal</span></h2>
+    <p style="max-width:600px; margin:auto;">The Placement Cell plays a crucial role in locating job opportunities for undergraduates and postgraduates passing out from the college. It helps bridge the gap between students and companies.</p>
+</section>
+  <div class="image-btn-wrapper">
+    <img src="img/JF3OUvgk_400x400.jpg" alt="Placement" class="logo">
+    <a href="http://localhost:808/get_started.php" class="btn">Get Started</a>
+</div>
+<section class="section section-dark companies">
+    <h2>Our Recruiters</h2>
+    <img src="img/download.png" alt="Wipro">
+    <img src="img/download (3).png" alt="Deloitte">
+    <img src="img/download (2).png" alt="Cognizant">
+    <img src="img/download (1).png" alt="TCS">
+</section>
+
+<section class="section section-light">
+    <h2>Objectives</h2>
+    <ul class="objectives">
+        <li>✅ Developing the students to meet the industry's recruitment process.</li>
+        <li>✅ To motivate students to develop technical knowledge and soft skills in terms of career planning, goal setting, etc.</li>
+        <li>✅ To provide students with professional skills and abilities to work in industries.</li>
+    </ul>
+   <!-- <img src="./BHANDARKARS ARTS AND SCIENCE PLACEMENT CELL_files/graph_img_placeholder.png" alt="Graph">-->
+</section>
+
+<section class="section section-dark">
+    <h2>Our Statistics</h2>
+    <div class="statistics">
+        <div class="stat">
+            <h3>1</h3>
+            <p>Total Drives</p>
+        </div>
+        <div class="stat">
+            <h3>1</h3>
+            <p>Job Offers</p>
+        </div>
+        <div class="stat">
+            <h3>5</h3>
+            <p>Off-Campus</p>
+        </div>
+        <div class="stat">
+            <h3>4</h3>
+            <p>Daily Users</p>
+        </div>
+    </div>
+</section>
+<section class="section section-light"> 
+    <form action="student_register.php" method="POST" enctype="multipart/form-data" style="max-width:600px; margin:auto; text-align:left;">
+    </form>
+     
+</section>
+
+<footer>
+    <p>© Copyright Code Empire. All rights reserved.</p>
+   <div class="social-icons">
+    <a href="placementcell.html"><i class="fab fa-facebook-square"></i></a>
+    <a href="placementcell.html"><i class="fab fa-twitter-square"></i></a>
+    <a href="placementcell.html"><i class="fab fa-instagram-square"></i></a>
+    <a href="placementcell.html"><i class="fab fa-linkedin"></i></a>
+  </div>
+</footer>
+
+
+
+</body></html>
